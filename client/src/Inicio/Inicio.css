@@ -46,4 +46,26 @@
     border: none;
     border-radius: 5px;
     cursor: pointer;
+    
+  transition: all 0.2s ease-in-out;
+  
+}
+
+.botao-saiba-mais:hover {
+    transform: translateY(-1px);
+    border-color: var(--cor--cinza);
+    color: var(--cor--cinza);
+}
+
+.botao-saiba-mais:active {
+  transform: translateY(0);
+}
+
+
+.swal2-icon.swal2-info {
+  border-color: var(--cor--branca);
+  color: var(--cor--branca);
+  width: 50px;
+  height: 50px;
+  font-size: 10px;
 }
