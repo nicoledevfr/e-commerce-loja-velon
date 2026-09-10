@@ -1,9 +1,9 @@
-import "./Navbar.css";
+import "./BarraDeNavegacao.css";
 
 
-function Navbar() {
+function BarraDeNavegacao() {
   return (
-    <div className="Navbar">
+    <div className="BarraDeNavegacao">
       <header>
         <nav className="container_navegacao">
           <div className="logomarca_velon">Velon</div>
@@ -38,7 +38,7 @@ function Navbar() {
   );
 }
 
-export default Navbar;
+export default BarraDeNavegacao;
 
 
 

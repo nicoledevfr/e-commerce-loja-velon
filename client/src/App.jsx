@@ -1,9 +1,9 @@
-import Navbar from "./Navbar/Navbar";
+import BarraDeNavegacao from "./BarraDeNavegacao/BarraDeNavegacao";
 import "./Styles/root.css";
-import "./Styles/reset.css"
+import "./Styles/reset.css";
 
 function App() {
-  return <Navbar />;
+  return <BarraDeNavegacao />;
 }
 
 export default App;
