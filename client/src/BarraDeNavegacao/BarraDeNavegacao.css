@@ -1,0 +1,38 @@
+body {
+    background-color: var(--cor--branca);
+}
+
+.logomarca_velon {
+    font-size: 3rem;
+    font-family: var(--font--marca);
+    display: flex;
+    align-items: center;
+    margin-left: 30px;
+    color: var(--cor--preta);
+}
+.links {
+    background-color: var(--cor--branca);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 20px;
+    list-style: none;
+   
+}
+.links a {
+     color: var(--cor--preta);
+     text-decoration: none;
+     font-family: var(--font--text);
+     font-size: 0.85rem; 
+}
+.container_navegacao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+    width: 100%;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+   
+}
