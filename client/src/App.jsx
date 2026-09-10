@@ -1,9 +1,17 @@
 import BarraDeNavegacao from "./BarraDeNavegacao/BarraDeNavegacao";
 import "./Styles/root.css";
 import "./Styles/reset.css";
+import Inicio from "./Inicio/Inicio";
+import Sobre from "./Sobre/Sobre";
 
 function App() {
-  return <BarraDeNavegacao />;
+  return (
+    <>
+      <BarraDeNavegacao />
+      <Inicio />
+      <Sobre />
+    </>
+  );
 }
 
 export default App;
