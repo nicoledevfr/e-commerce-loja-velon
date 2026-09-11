@@ -7,8 +7,10 @@ function notFound(req, res) {
 function errorHandler(error, req, res, next) {
   console.error(error);
 
-  res.status(error.statusCode || 500).json({
-    error: error.statusCode ? error.message : "Erro interno do servidor.",
+  const statusCode = error.statusCode || error.status || 500;
+
+  res.status(statusCode).json({
+    error: statusCode < 500 ? error.message : "Erro interno do servidor.",
   });
 }
 

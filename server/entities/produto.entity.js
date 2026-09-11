@@ -29,6 +29,12 @@ const ProdutoEntity = new EntitySchema({
       length: 500,
       nullable: true,
     },
+    categoria: {
+      type: "varchar",
+      length: 20,
+      nullable: false,
+      default: "Populares",
+    },
     disponivel: {
       type: "boolean",
       default: true,
