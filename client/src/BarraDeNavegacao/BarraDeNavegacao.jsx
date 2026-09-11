@@ -1,6 +1,5 @@
 import "./BarraDeNavegacao.css";
 
-
 function BarraDeNavegacao() {
   return (
     <div className="BarraDeNavegacao">
@@ -22,6 +21,9 @@ function BarraDeNavegacao() {
                 <a href="#Diferenciais">Diferenciais</a>
               </li>
               <li>
+                <a href="#NoirEssence">Noir Essence</a>
+              </li>
+              <li>
                 <a href="#Editorial">Editorial</a>
               </li>
               <li>
@@ -36,7 +38,3 @@ function BarraDeNavegacao() {
 }
 
 export default BarraDeNavegacao;
-
-
-
-

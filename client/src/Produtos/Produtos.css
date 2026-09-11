@@ -1,0 +1,105 @@
+span {
+  margin-top: 20px;
+  color: black;
+}
+
+.titulo-produtos {
+  font-size: 30px;
+  font-family: var(--font--title);
+  font-weight: 600;
+  margin-top: 140px;
+  margin-right: auto;
+  margin-left: auto;
+  margin-bottom: 30px;
+  width: 80%;
+}
+.produtos {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+.container-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 240px));
+  justify-content: center;
+  gap: 24px;
+  width: 80%;
+  background-color: rgb(218, 218, 218);
+  border-radius: 10px;
+}
+
+/* Estilo base do card */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  will-change: transform; /* Otimiza a performance da animação */
+}
+
+/* Efeito no Hover */
+.card:hover {
+  transform: translateY(-8px); /* Move o card 8px para cima */
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15); /* Aumenta a sombra para dar efeito de elevação */
+}
+.card-produto {
+  background-color: var(--cor--branca);
+  display: flex;
+  flex-direction: column;
+  width: 240px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  border-radius: 8px;
+  box-shadow:
+    rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
+    rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  will-change: transform; 
+}
+.card-produto:hover {
+  transform: translateY(-8px); 
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15); 
+}
+
+.preco-produto,
+.nome-produto,
+button {
+  margin-top: 15px;
+  margin-left: 10px;
+  margin-right: 10px;
+  font-family: var(--font--text);
+}
+.botao-comprar-produto {
+  background-color: var(--cor--preta);
+  color: var(--cor--branca);
+  border: 1px solid #333333;
+  padding: 10px 20px;
+  font-family: var(--font--text);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  outline: none;
+  margin-bottom: 10px;
+}
+
+.botao-comprar-produto:hover {
+  background-color: #111111;
+  border-color: var(--cor--cinza);
+  color: var(--cor--cinza);
+  transform: translateY(-1px);
+}
+.botao-comprar-produto:active {
+  transform: translateY(0);
+  background-color: #000000;
+}
+
+.container-imagem {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+.container-imagem img {
+  width: 90%;
+  height: 250px;
+}
