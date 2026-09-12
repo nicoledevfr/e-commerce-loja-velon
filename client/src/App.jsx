@@ -6,7 +6,7 @@ import Produtos from "./Produtos/Produtos";
 import Pagamento from "./Produtos/Pagamento";
 import "./Styles/root.css";
 import "./Styles/reset.css";
-import RodaPe from "./RodaPe/RodaPe";
+import RodaPe from "./RodaPe/Rodape";
 
 function App() {
   return (
