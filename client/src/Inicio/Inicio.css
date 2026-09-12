@@ -38,16 +38,15 @@
 }
 .botao-saiba-mais {
     margin-top: 20px; 
-    background-color: black;
-    color: white;
+    background-color: var(--cor--preta);
+    color: var(--cor--branca);
     font-family: var(--font--text);
     font-size: 1rem;
     padding: 10px 20px;
     border: none;
     border-radius: 5px;
     cursor: pointer;
-    
-  transition: all 0.2s ease-in-out;
+    transition: all 0.2s ease-in-out;
   
 }
 

@@ -1,0 +1,115 @@
+.titulo-pagamento {
+    font-size: 55px;
+    font-family: var(--font--text);
+    margin-top: 80px;
+}
+.subtitulo-pagamento {
+    font-size: 23px;
+    margin-top: 20px;
+}
+.texto-resumo-compra {
+    font-size: 20px;
+    margin-top: 50px;
+    text-align: center;
+}
+.resumo-compra {
+    border: 1px solid black;
+    border-radius: 10px;
+    width: 300px;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    
+}
+.pagamento-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 400px;
+    font-family: var(--font--text);
+}
+
+.cor-produto {
+    margin-left: 10px;
+    margin-bottom: 5px;
+}
+.total-compra {
+    margin-top: 10px;
+    margin-left: 50px;
+    font-size: 15px;
+}
+.frete {
+    margin-top: 150px;
+    font-size: 15px;
+    margin-left: 50px;
+}
+.info-produto {
+    margin-top: 20px;
+    font-size: 13px;
+    border-radius: 10px;
+    border: 1px solid var(--cor--preta);
+}
+.botao-pagar {
+    width: 200px;
+    margin-top: 20px; 
+    background-color: var(--cor--preta);
+    color: var(--cor--branca);
+    font-family: var(--font--text);
+    font-size: 1rem;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+  
+}
+.container-botao-pagar {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.botao-pagar:hover {
+    transform: translateY(-1px);
+    border-color: var(--cor--cinza);
+    color: var(--cor--cinza);
+}
+
+.botao-pagar:active {
+  transform: translateY(0);
+}
+.quantidade-produtos {
+    width: 20px;
+    height: 18px;
+    margin: 10px;
+    border-color: black;
+    border-radius: 3px;
+}
+.nome-e-quantia {
+ display: flex;
+ margin-top: 10px;
+ align-items: center;
+}
+
+.botao-ok-pagamento {
+   margin-top: 20px; 
+    background-color: var(--cor--branca);
+    color: var(--cor--preta);
+    font-family: var(--font--text);
+    font-size: 1rem;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+   
+}
+
+.titulo-swal-compra {
+    font-family: var(--font--text);
+}
+.texto-swal-compra {
+    font-family: var(--font--text);
+    font-size: 15px;
+    color: blueviolet;
+}
