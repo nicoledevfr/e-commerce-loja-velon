@@ -4,7 +4,7 @@ export function RodaPe() {
   const anoAtual = new Date().getFullYear();
 
   return (
-    <footer className="rodape-velon">
+    <footer className="rodape-velon" id="contato">
       <div className="rodape-conteudo">
         <div className="rodape-marca">
           <h2 className="rodape-logo">VELON</h2>
@@ -19,9 +19,6 @@ export function RodaPe() {
             </li>
             <li>
               <a href="#Envios">Envios e Devoluções</a>
-            </li>
-            <li>
-              <a href="#Contato">Contato</a>
             </li>
             <li>
               <a href="#Privacidade">Termos e Privacidade</a>
