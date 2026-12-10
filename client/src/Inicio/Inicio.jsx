@@ -1,5 +1,5 @@
 import "./Inicio.css";
-import imagemmodelo from "../assets/modelo-ficticio-colecaonoir.jpg";
+import imagemmodelo from "../assets/modelo-ficticio-noir.jpg";
 import Swal from 'sweetalert2'
 
 function Inicio() {
