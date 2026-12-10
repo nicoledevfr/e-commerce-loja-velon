@@ -16,7 +16,7 @@ function Inicio() {
     })
   }
   return (
-    <div className="inicio">
+    <div className="inicio" id="home">
       <div className="parte-texto">
         <p>COLEÇÃO</p>
         <h2>NOIR ESSENCE</h2>
