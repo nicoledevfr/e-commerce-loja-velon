@@ -1,34 +1,41 @@
 import "./BarraDeNavegacao.css";
-
+import { useState } from "react";
 
 function BarraDeNavegacao() {
+  const [estaAberto, setEstaAberto] = useState(false);
+
+  function HamburguerNav() {
+    setEstaAberto(!estaAberto);
+  }
+
+
   return (
     <div className="BarraDeNavegacao">
       <header>
         <nav className="container_navegacao">
           <div className="logomarca_velon">Velon</div>
-          <div className="barraDeNavegacao">
+
+         <button 
+            className={`botao_hamburguer ${estaAberto ? "ativo" : ""}`} 
+            onClick={HamburguerNav}
+            aria-label="Abrir menu"
+          >
+            <span className="linha"></span>
+            <span className="linha"></span>
+            <span className="linha"></span>
+          </button>
+
+
+          <div className={`barraDeNavegacao ${estaAberto ? "ativa" : ""}`}>
             <ul className="links">
               <li>
-                <a href="#home">Home</a>
+                <a href="#home" onClick={() => setEstaAberto(false)}>Home</a>
               </li>
               <li>
-                <a href="#catalogo">Catalogo</a>
+                <a href="#catalogo" onClick={() => setEstaAberto(false)}>Catalogo</a>
               </li>
               <li>
-                <a href="#contato">Contato</a>
-              </li>
-              <li>
-                <a href="#Diferenciais">Diferenciais</a>
-              </li>
-              <li>
-                <a href="#NoirEssence">Noir Essence</a>
-              </li>
-              <li>
-                <a href="#Editorial">Editorial</a>
-              </li>
-              <li>
-                <a href="InnerCircle">InnerCircle</a>
+                <a href="#contato" onClick={() => setEstaAberto(false)}>Contato</a>
               </li>
             </ul>
           </div>
@@ -39,6 +46,11 @@ function BarraDeNavegacao() {
 }
 
 export default BarraDeNavegacao;
+
+
+
+
+
 
 
 

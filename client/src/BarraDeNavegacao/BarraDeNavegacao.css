@@ -2,6 +2,18 @@ body {
     background-color: var(--cor--branca);
 }
 
+.container_navegacao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+    width: 100%;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    background-color: var(--cor--branca);
+    position: relative;
+    z-index: 100;
+}
+
 .logomarca_velon {
     font-size: 3rem;
     font-family: var(--font--marca);
@@ -10,6 +22,7 @@ body {
     margin-left: 30px;
     color: var(--cor--preta);
 }
+
 .links {
     background-color: var(--cor--branca);
     display: flex;
@@ -19,20 +32,75 @@ body {
     gap: 20px;
     padding: 10px 20px;
     list-style: none;
-   
+    margin-right: 20px;
 }
+
 .links a {
-     color: var(--cor--preta);
-     text-decoration: none;
-     font-family: var(--font--text);
-     font-size: 0.85rem; 
+    color: var(--cor--preta);
+    text-decoration: none;
+    font-family: var(--font--text);
+    font-size: 0.85rem; 
 }
-.container_navegacao {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    height: 80px;
-    width: 100%;
-    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
-   
+
+/* Botão Hambúrguer (Oculto por padrão no Desktop) */
+.botao_hamburguer {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    flex-direction: column;
+    gap: 5px;
+    margin-right: 30px;
+    padding: 5px;
+}
+
+.linha {
+    width: 25px;
+    height: 2px;
+    background-color: var(--cor--preta);
+    transition: all 0.3s ease;
+}
+
+/* --- Adaptativo para Telas Menores (Mobile) --- */
+@media (max-width: 768px) {
+    /* Exibe o botão de três linhas no mobile */
+    .botao_hamburguer {
+        display: flex;
+    }
+
+    /* Oculta o container dos links por padrão */
+    .barraDeNavegacao {
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background-color: var(--cor--branca);
+        box-shadow: rgba(0, 0, 0, 0.15) 0px 10px 15px;
+    }
+
+    /* Quando estaAberto for true (adiciona a classe .ativa no React) */
+    .barraDeNavegacao.ativa {
+        display: block;
+    }
+
+    .links {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+        margin-right: 0;
+    }
+
+    /* Animação do botão para formato de "X" quando ativo */
+    .botao_hamburguer.ativo .linha:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .botao_hamburguer.ativo .linha:nth-child(2) {
+        opacity: 0;
+    }
+
+    .botao_hamburguer.ativo .linha:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
 }
