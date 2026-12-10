@@ -1,0 +1,72 @@
+
+
+.inicio {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    margin-bottom: 200px;
+    gap: 20px;
+    
+}
+.parte-texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: 50%;
+    padding-left: 50px;
+}
+.parte-texto p {
+    font-family: var(--font--destaque);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--cor--preta);
+}
+.parte-texto h2 {
+    font-family: var(--font--title);
+    font-weight: 400;
+    font-size: 5.5rem;
+    color: var(--cor--preta);
+}
+.parte-imagem {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 50%;
+}
+.parte-imagem img {
+    width: 100%;
+}
+.botao-saiba-mais {
+    margin-top: 20px; 
+    background-color: black;
+    color: white;
+    font-family: var(--font--text);
+    font-size: 1rem;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    
+  transition: all 0.2s ease-in-out;
+  
+}
+
+.botao-saiba-mais:hover {
+    transform: translateY(-1px);
+    border-color: var(--cor--cinza);
+    color: var(--cor--cinza);
+}
+
+.botao-saiba-mais:active {
+  transform: translateY(0);
+}
+
+
+.swal2-icon.swal2-info {
+  border-color: var(--cor--branca);
+  color: var(--cor--branca);
+  width: 50px;
+  height: 50px;
+  font-size: 10px;
+}
