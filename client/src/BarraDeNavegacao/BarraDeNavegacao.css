@@ -1,5 +1,6 @@
 body {
     background-color: var(--cor--branca);
+  
 }
 
 .container_navegacao {
@@ -10,8 +11,10 @@ body {
     width: 100%;
     box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
     background-color: var(--cor--branca);
-    position: relative;
+    position: fixed;
+    top: 0;
     z-index: 100;
+
 }
 
 .logomarca_velon {
