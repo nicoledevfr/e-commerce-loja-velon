@@ -20,10 +20,12 @@ span {
 }
 .container-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 240px));
-  justify-content: center;
-  gap: 24px;
-  width: 80%;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  justify-content: stretch;
+  gap: 14px;
+  width: min(90%, 1200px);
+  padding: 16px;
+  box-sizing: border-box;
   background-color: rgb(218, 218, 218);
   border-radius: 10px;
 }
@@ -46,9 +48,10 @@ span {
   display: flex;
   flex-direction: column;
   height: 420px;
-  width: 230px;
-  margin-top: 40px;
-  margin-bottom: 40px;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  box-sizing: border-box;
   border-radius: 8px;
   box-shadow:
     rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
@@ -158,4 +161,26 @@ span {
 }
 .swal-subtitulo {
   font-family: var(--font--text);
+}
+
+@media (max-width: 600px) {
+  .container-cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    width: 100%;
+    padding: 12px;
+  }
+
+  .card-produto {
+    height: auto;
+    width: 92%;
+    min-height: 590px;
+    justify-self: center;
+  }
+
+  .container-imagem img {
+    width: 90%;
+    height: 360px;
+    object-fit: cover;
+  }
 }
