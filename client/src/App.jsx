@@ -3,6 +3,7 @@ import "./Styles/root.css";
 import "./Styles/reset.css";
 import Inicio from "./Inicio/Inicio";
 import Sobre from "./Sobre/Sobre";
+import Produtos from "./Produtos/Produtos";
 
 function App() {
   return (
@@ -10,6 +11,7 @@ function App() {
       <BarraDeNavegacao />
       <Inicio />
       <Sobre />
+      <Produtos />
     </>
   );
 }
