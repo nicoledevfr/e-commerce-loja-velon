@@ -20,17 +20,21 @@ span {
 }
 .container-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 240px));
-  justify-content: center;
-  gap: 24px;
-  width: 80%;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  justify-content: stretch;
+  gap: 14px;
+  width: min(90%, 1200px);
+  padding: 16px;
+  box-sizing: border-box;
   background-color: rgb(218, 218, 218);
   border-radius: 10px;
 }
 
 /* Estilo base do card */
 .card {
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
   will-change: transform; /* Otimiza a performance da animação */
 }
 
@@ -43,29 +47,39 @@ span {
   background-color: var(--cor--branca);
   display: flex;
   flex-direction: column;
-  width: 240px;
-  margin-top: 40px;
-  margin-bottom: 40px;
+  height: 420px;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  box-sizing: border-box;
   border-radius: 8px;
   box-shadow:
     rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
     rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
     rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  will-change: transform; 
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  will-change: transform;
 }
 .card-produto:hover {
-  transform: translateY(-8px); 
-  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15); 
+  transform: translateY(-8px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
 }
 
 .preco-produto,
-.nome-produto,
-button {
+.nome-produto {
   margin-top: 15px;
   margin-left: 10px;
   margin-right: 10px;
   font-family: var(--font--text);
+}
+.nome-produto {
+  min-height: 42px;
+  margin-bottom: 0;
+}
+.preco-produto {
+  margin-bottom: 15px;
 }
 .botao-comprar-produto {
   background-color: var(--cor--preta);
@@ -80,7 +94,7 @@ button {
   cursor: pointer;
   transition: all 0.2s ease-in-out;
   outline: none;
-  margin-bottom: 10px;
+  margin: auto 10px 10px;
 }
 
 .botao-comprar-produto:hover {
@@ -102,4 +116,71 @@ button {
 .container-imagem img {
   width: 90%;
   height: 250px;
+  object-fit: cover;
+}
+
+
+.meu-botao-confirmar {
+  background-color: var(--cor--branca);
+  color: #000000;
+  font-family: var(--font--text);
+  font-weight: 700;
+  border: none;
+  border-radius: 3px;
+  padding: 12px 20px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.meu-botao-confirmar:hover {
+  opacity: 0.9;
+}
+
+
+.meu-botao-cancelar {
+  background-color: transparent;
+  color: var(--cor--cinza);
+  border: 1px solid var(--cor--cinza);
+  font-family: var(--font--text);
+  border-radius: 3px;
+  padding: 12px 20px;
+  margin-right: 12px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.meu-botao-cancelar:hover {
+  color: var(--cor--branca);
+  border-color: var(--cor--branca);
+}
+
+.swal-titulo {
+  font-family: var(--font--text);
+}
+.swal-subtitulo {
+  font-family: var(--font--text);
+}
+
+@media (max-width: 600px) {
+  .container-cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    width: 100%;
+    padding: 12px;
+  }
+
+  .card-produto {
+    height: auto;
+    width: 92%;
+    min-height: 590px;
+    justify-self: center;
+  }
+
+  .container-imagem img {
+    width: 90%;
+    height: 360px;
+    object-fit: cover;
+  }
 }

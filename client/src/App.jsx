@@ -7,7 +7,6 @@ import "./Styles/root.css";
 import "./Styles/reset.css";
 
 
-
 function App() {
   return (
     <>
