@@ -2,9 +2,11 @@ import BarraDeNavegacao from "./BarraDeNavegacao/BarraDeNavegacao";
 import Inicio from "./Inicio/Inicio";
 import Sobre from "./Sobre/Sobre";
 import Produtos from "./Produtos/Produtos";
+import RodaPe from "./RodaPe/RodaPe";
 import "./Styles/root.css";
 import "./Styles/reset.css";
-import RodaPe from "./RodaPe/RodaPe";
+
+
 
 function App() {
   return (

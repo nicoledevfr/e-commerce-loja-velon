@@ -1,18 +1,17 @@
 .banner-sobre {
-  width: 100%;
-  height: 180px;
-  background-color: var(--cor--preta);
-  color: var(--cor--branca);
-  font-size: 1.7rem;
-  font-family: var(--font--destaque);
-  font-weight: 500;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+    width: 100%;
+    height: 100px;
+    background-color: var(--cor--cinza);
+    color: var(--cor--preta);
+    font-size: 1.0rem;
+    font-family: var(--font--destaque);
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .banner-sobre:hover {
-  background-color: var(--cor--cinza);
-
-  color: white;
+    background-color: #111111;
+    color: white;
 }
