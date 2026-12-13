@@ -1,4 +1,4 @@
-import "./RodaPe.css";
+import "./Rodape.css";
 
 export function RodaPe() {
   const anoAtual = new Date().getFullYear();
