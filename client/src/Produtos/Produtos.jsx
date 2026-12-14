@@ -8,7 +8,7 @@ function Produtos() {
   const [produtos, setProdutos] = useState([]);
   const [loading, setLoading] = useState(true);
   const navigate = useNavigate();
-  const apiUrl = import.meta.env.VITE_API_URL || "http://localhost:3001";
+  const apiUrl = "https://e-commerce-loja-velon.onrender.com";
 
   useEffect(() => {
     axios
