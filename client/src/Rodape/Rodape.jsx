@@ -1,8 +1,6 @@
 import "./Rodape.css";
 
 export function Rodape() {
-  const anoAtual = new Date().getFullYear();
-
   return (
     <footer className="rodape-velon" id="contato">
       <div className="rodape-conteudo">

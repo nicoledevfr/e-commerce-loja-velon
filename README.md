@@ -114,6 +114,24 @@ npm run preview
 
 `npm run preview` serve localmente a versão gerada por `npm run build`.
 
+### Deploy na Vercel
+
+Para publicar o frontend, configure o diretório raiz do projeto como `client`. A Vercel deve executar:
+
+```text
+Build Command: npm run build
+Output Directory: dist
+Install Command: npm install
+```
+
+Configure a variável de ambiente `VITE_API_URL` com a URL pública do backend, por exemplo:
+
+```text
+VITE_API_URL=https://api.exemplo.com
+```
+
+O arquivo `client/vercel.json` redireciona as rotas do React Router para `index.html`.
+
 ## Estrutura do projeto
 
 ```text

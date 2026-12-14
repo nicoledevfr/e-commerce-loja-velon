@@ -19,7 +19,7 @@ function App() {
             <Inicio />
             <Sobre />
             <Produtos />
-            <RodaPe />
+            <Rodape />
           </>
         }
       />

@@ -8,10 +8,11 @@ function Produtos() {
   const [produtos, setProdutos] = useState([]);
   const [loading, setLoading] = useState(true);
   const navigate = useNavigate();
+  const apiUrl = import.meta.env.VITE_API_URL || "http://localhost:3001";
 
   useEffect(() => {
     axios
-      .get("http://localhost:3001/api/produtos")
+      .get(`${apiUrl}/api/produtos`)
       .then((response) => {
         setProdutos(response.data);
       })
@@ -21,7 +22,7 @@ function Produtos() {
       .finally(() => {
         setLoading(false);
       });
-  }, []);
+  }, [apiUrl]);
 
   const produtosNoir = produtos.filter((p) => p.categoria === "Noir");
   const produtosPopulares = produtos.filter((p) => p.categoria === "Populares");
