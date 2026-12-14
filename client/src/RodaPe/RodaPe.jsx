@@ -7,8 +7,8 @@ export function RodaPe() {
     <footer className="rodape-velon" id="contato">
       <div className="rodape-conteudo">
         <div className="rodape-marca">
-          <h2 className="rodape-logo">VELON</h2>
-          <p className="rodape-subtitulo">Essência Noir & Moda Subterrânea.</p>
+          <h2 className="rodape-logo">Velon</h2>
+          <p className="rodape-subtitulo">Esse site é uma demonstração de um projeto de e-commerce, criado para fins educacionais.</p>
         </div>
 
         <div className="rodape-coluna">
@@ -50,7 +50,6 @@ export function RodaPe() {
       </div>
 
       <div className="rodape-inferior">
-        <p>&copy; {anoAtual} VELON. TODOS OS DIREITOS RESERVADOS.</p>
 
         <p className="rodape-credito">
           DESENVOLVIDO POR <span>nicoledevfr</span>
