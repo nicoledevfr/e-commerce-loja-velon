@@ -28,7 +28,36 @@ function Produtos() {
 
   if (loading) return <p>Carregando produtos...</p>;
 
-  function ClicarNoComprar() {
+  function ClicarNoComprar(produto) {
+    try {
+      const carrinho = JSON.parse(localStorage.getItem("carrinho") || "[]");
+
+      if (!Array.isArray(carrinho)) {
+        throw new Error("Os dados salvos no carrinho são inválidos.");
+      }
+
+      const itemExistente = carrinho.find((item) => item.id === produto.id);
+      const carrinhoAtualizado = itemExistente
+        ? carrinho.map((item) =>
+            item.id === produto.id
+              ? { ...item, quantidade: (Number(item.quantidade) || 1) + 1 }
+              : item,
+          )
+        : [...carrinho, { ...produto, quantidade: 1 }];
+
+      localStorage.setItem("carrinho", JSON.stringify(carrinhoAtualizado));
+    } catch (error) {
+      console.error("Erro ao adicionar produto ao carrinho:", error);
+      Swal.fire({
+        title: "NÃO FOI POSSÍVEL ADICIONAR",
+        text: "Tente novamente.",
+        icon: "error",
+        background: "#0a0a0a",
+        color: "#ffffff",
+      });
+      return;
+    }
+
     Swal.fire({
       title: "ITEM ADICIONADO",
       text: "O produto foi adicionado na sua sacola.",
@@ -69,7 +98,7 @@ function Produtos() {
                 <p className="preco-produto">R$ {produto.preco}</p>
                 <button
                   className="botao-comprar-produto"
-                  onClick={ClicarNoComprar}
+                  onClick={() => ClicarNoComprar(produto)}
                 >
                   Comprar
                 </button>
@@ -92,7 +121,7 @@ function Produtos() {
                 <p className="preco-produto">R$ {produto.preco}</p>
                 <button
                   className="botao-comprar-produto"
-                  onClick={ClicarNoComprar}
+                  onClick={() => ClicarNoComprar(produto)}
                 >
                   Comprar
                 </button>

@@ -1,7 +1,7 @@
 .titulo-pagamento {
-    font-size: 55px;
+    font-size: 58px;
     font-family: var(--font--text);
-    margin-top: 80px;
+
 }
 .subtitulo-pagamento {
     font-size: 23px;
@@ -11,6 +11,11 @@
     font-size: 20px;
     margin-top: 50px;
     text-align: center;
+}
+.btn-voltar-pagamento {
+    font-size: 50px;
+    margin-bottom: 20px;
+    color: black;
 }
 .resumo-compra {
     border: 1px solid black;
@@ -25,14 +30,12 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 400px;
+    min-height: 100vh;
+    gap: 40px;
     font-family: var(--font--text);
+    box-sizing: border-box;
 }
 
-.cor-produto {
-    margin-left: 10px;
-    margin-bottom: 5px;
-}
 .total-compra {
     margin-top: 10px;
     margin-left: 50px;
@@ -43,11 +46,52 @@
     font-size: 15px;
     margin-left: 50px;
 }
-.info-produto {
+.info-produtos {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-height: min(50vh, 420px);
     margin-top: 20px;
+    padding: 16px;
     font-size: 13px;
     border-radius: 10px;
     border: 1px solid var(--cor--preta);
+    box-sizing: border-box;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-color: #888 transparent;
+    scrollbar-width: thin;
+}
+.info-produtos::-webkit-scrollbar {
+    width: 8px;
+}
+.info-produtos::-webkit-scrollbar-track {
+    background: transparent;
+}
+.info-produtos::-webkit-scrollbar-thumb {
+    border-radius: 8px;
+    background-color: #888;
+}
+.info-produtos::-webkit-scrollbar-thumb:hover {
+    background-color: #555;
+}
+.info-produto {
+    background-color: rgba(111, 111, 111, 0.12);
+    border-radius: 10px;
+    padding: 14px;
+}
+.info-produtos .nome-produto {
+    flex: 1;
+    min-width: 0;
+    min-height: 0;
+    margin: 0;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+.info-produtos .cor-produto,
+.info-produtos .preco-produto {
+    margin: 0;
+    line-height: 1.4;
 }
 .botao-pagar {
     width: 200px;
@@ -78,19 +122,89 @@
 .botao-pagar:active {
   transform: translateY(0);
 }
-.quantidade-produtos {
-    width: 20px;
-    height: 18px;
-    margin: 10px;
-    border-color: black;
-    border-radius: 3px;
-}
-.nome-e-quantia {
- display: flex;
- margin-top: 10px;
- align-items: center;
+
+.icone-carrinho {
+    display: flex;
+    font-size: 160px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 20px;
 }
 
+.quantidade-produtos {
+    width: 42px;
+    height: 36px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--cor--preta);
+    font: inherit;
+    font-weight: 600;
+    box-sizing: border-box;
+    text-align: center;
+    appearance: textfield;
+}
+.quantidade-produtos::-webkit-inner-spin-button,
+.quantidade-produtos::-webkit-outer-spin-button {
+    margin: 0;
+    appearance: none;
+}
+.nome-e-quantia {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 0;
+}
+.controle-quantidade {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    overflow: hidden;
+    border: 1px solid #d5d5d5;
+    border-radius: 8px;
+    background-color: var(--cor--branca);
+}
+.botao-ajustar-quantidade {
+    display: grid;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    place-items: center;
+    border: 0;
+    background: transparent;
+    color: var(--cor--preta);
+    font: inherit;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+.botao-ajustar-quantidade:hover:not(:disabled) {
+    background-color: var(--cor--preta);
+    color: var(--cor--branca);
+}
+.botao-ajustar-quantidade:disabled {
+    color: #a0a0a0;
+    cursor: not-allowed;
+}
+.botao-ajustar-quantidade:focus-visible,
+.quantidade-produtos:focus-visible {
+    outline: 2px solid #568a61;
+    outline-offset: -2px;
+}
+.botao-remover-produto {
+    margin-left: 10px;
+    background-color: transparent;
+    border: none;
+    color: black;
+    cursor: pointer;
+    font-size: 25px;
+    transition: color 0.2s ease-in-out;
+}
+.botao-remover-produto:hover {
+    color: red;
+}
 .botao-ok-pagamento {
    margin-top: 20px; 
     background-color: var(--cor--branca);
