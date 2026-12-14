@@ -17,16 +17,17 @@
 
 .rodape-logo {
   font-size: 32px;
-  font-weight: 800;
-  font-family: var(--font--text);
+  font-weight: 500;
+  font-family: var(--font--marca);
   letter-spacing: 6px;
   margin: 0 0 8px;
 }
 
 .rodape-subtitulo {
+  width: 18rem;
   color: var(--cor--cinza);
   font-family: var(--font--text);
-  font-size: 13px;
+  font-size: 12px;
   letter-spacing: 1px;
   margin-bottom: 24px;
 }
