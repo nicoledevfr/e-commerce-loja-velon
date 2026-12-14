@@ -1,0 +1,103 @@
+.rodape-velon {
+  background-color: var(--cor--preta);
+  color: var(--cor--branca);
+  border-top: 1px solid #1a1a1a;
+  overflow: hidden;
+  margin-top: 100px;
+}
+
+.rodape-conteudo {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px 40px;
+}
+
+.rodape-logo {
+  font-size: 32px;
+  font-weight: 800;
+  font-family: var(--font--text);
+  letter-spacing: 6px;
+  margin: 0 0 8px;
+}
+
+.rodape-subtitulo {
+  color: var(--cor--cinza);
+  font-family: var(--font--text);
+  font-size: 13px;
+  letter-spacing: 1px;
+  margin-bottom: 24px;
+}
+
+.rodape-titulo {
+  font-size: 11px;
+  font-weight: 900;
+  font-family: var(--font--text);
+  letter-spacing: 2px;
+  color: var(--cor--branca);
+  margin-bottom: 20px;
+}
+
+.rodape-coluna ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.rodape-coluna li {
+  margin-bottom: 12px;
+}
+
+.rodape-coluna a {
+  display: inline-block;
+  color: #888888;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1px;
+  transition: all 0.2s ease;
+  font-family: var(--font--text);
+}
+
+.rodape-coluna a:hover {
+  color: #ffffff;
+  transform: translateX(5px);
+}
+
+.rodape-inferior {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  border-top: 1px solid #111111;
+  font-family: var(--font--text);
+  font-size: 10px;
+  color: #444444;
+  letter-spacing: 1px;
+}
+
+.rodape-credito span {
+  color: var(--cor--branca);
+  font-weight: 700;
+  font-family: var(--font--text);
+}
+
+@media (max-width: 768px) {
+  .rodape-conteudo {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  .rodape-marca {
+    grid-column: span 2;
+  }
+
+  .rodape-inferior {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}
