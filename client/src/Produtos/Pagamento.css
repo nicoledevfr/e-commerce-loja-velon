@@ -226,3 +226,87 @@
     font-size: 15px;
     color: blueviolet;
 }
+
+@media (max-width: 900px) {
+    .pagamento-container {
+        flex-direction: column;
+        align-items: stretch;
+        min-height: 100vh;
+        padding: 32px 24px;
+        gap: 28px;
+    }
+
+    .pagamento-container > div:first-child {
+        min-width: 0;
+    }
+
+    .titulo-pagamento {
+        font-size: clamp(2rem, 6vw, 3.5rem);
+        line-height: 1.1;
+    }
+
+    .resumo-compra {
+        width: 100%;
+        margin-top: 0;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .texto-resumo-compra {
+        margin-top: 0;
+    }
+
+    .frete,
+    .total-compra {
+        margin-left: 0;
+    }
+
+    .frete {
+        margin-top: 24px;
+    }
+
+    .total-compra {
+        margin-top: 16px;
+    }
+
+    .icone-carrinho {
+        font-size: clamp(5rem, 18vw, 10rem);
+        margin-top: 12px;
+    }
+
+    .container-botao-pagar {
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .pagamento-container {
+        padding: 24px 14px;
+        gap: 22px;
+    }
+
+    .subtitulo-pagamento {
+        font-size: 1.2rem;
+    }
+
+    .info-produtos {
+        max-height: 45vh;
+        padding: 12px;
+    }
+
+    .nome-e-quantia {
+        flex-wrap: wrap;
+    }
+
+    .nome-e-quantia .nome-produto {
+        flex: 1 0 100%;
+    }
+
+    .botao-remover-produto {
+        margin-left: auto;
+    }
+
+    .resumo-compra {
+        padding: 18px;
+    }
+}

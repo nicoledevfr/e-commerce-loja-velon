@@ -1,6 +1,8 @@
 .banner-sobre {
     width: 100%;
     height: 100px;
+    padding: 0 20px;
+    box-sizing: border-box;
     margin-top: 100px;
     background-color: #111111;
     color: var(--cor--branca);
@@ -10,9 +12,21 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    text-align: center;
+    line-height: 1.3;
 }
 
 .banner-sobre:hover {
     background-color: var(--cor--cinza);
     color: white;
+}
+
+@media (max-width: 600px) {
+    .banner-sobre {
+        height: auto;
+        min-height: 96px;
+        margin-top: 70px;
+        padding: 22px 20px;
+        font-size: clamp(1.1rem, 5vw, 1.5rem);
+    }
 }

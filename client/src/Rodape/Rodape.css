@@ -24,7 +24,7 @@
 }
 
 .rodape-subtitulo {
-  width: 18rem;
+  width: min(100%, 18rem);
   color: var(--cor--cinza);
   font-family: var(--font--text);
   font-size: 12px;
@@ -88,8 +88,9 @@
 
 @media (max-width: 768px) {
   .rodape-conteudo {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 30px;
+    padding: 44px 20px 30px;
   }
 
   .rodape-marca {
@@ -100,5 +101,25 @@
     flex-direction: column;
     gap: 12px;
     text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .rodape-conteudo {
+    gap: 24px;
+    padding: 40px 18px 28px;
+  }
+
+  .rodape-logo {
+    font-size: 28px;
+  }
+
+  .rodape-coluna a {
+    line-height: 1.5;
+  }
+
+  .rodape-inferior {
+    padding: 18px;
+    line-height: 1.5;
   }
 }

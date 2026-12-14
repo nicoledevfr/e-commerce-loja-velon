@@ -69,3 +69,53 @@
   height: 50px;
   font-size: 10px;
 }
+
+@media (max-width: 900px) {
+  .inicio {
+    gap: 16px;
+    margin-top: 100px;
+    margin-bottom: 120px;
+  }
+
+  .parte-texto {
+    padding-left: clamp(24px, 5vw, 48px);
+  }
+
+  .parte-texto h2 {
+    font-size: clamp(2.7rem, 6vw, 4.4rem);
+    line-height: 1.05;
+  }
+}
+
+@media (max-width: 600px) {
+  .inicio {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+    margin: 100px 0 80px;
+  }
+
+  .parte-texto {
+    width: 100%;
+    padding: 0 24px;
+    box-sizing: border-box;
+  }
+
+  .parte-texto p {
+    font-size: 1.15rem;
+  }
+
+  .parte-texto h2 {
+    font-size: clamp(2.35rem, 10vw, 3.5rem);
+  }
+
+  .parte-imagem {
+    width: 100%;
+  }
+
+  .parte-imagem img {
+    max-height: 60vh;
+    object-fit: cover;
+    object-position: center;
+  }
+}

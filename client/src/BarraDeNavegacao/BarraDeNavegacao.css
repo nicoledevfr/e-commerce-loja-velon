@@ -3,6 +3,12 @@ body {
   
 }
 
+#home,
+#catalogo,
+#contato {
+    scroll-margin-top: 90px;
+}
+
 .container_navegacao {
     display: flex;
     align-items: center;
@@ -103,6 +109,10 @@ body {
         margin-right: 0;
     }
 
+    .links a {
+        padding: 8px 12px;
+    }
+
     /* Animação do botão para formato de "X" quando ativo */
     .botao_hamburguer.ativo .linha:nth-child(1) {
         transform: translateY(7px) rotate(45deg);
@@ -114,5 +124,16 @@ body {
 
     .botao_hamburguer.ativo .linha:nth-child(3) {
         transform: translateY(-7px) rotate(-45deg);
+    }
+}
+
+@media (max-width: 400px) {
+    .logomarca_velon {
+        margin-left: 20px;
+        font-size: 2.6rem;
+    }
+
+    .botao_hamburguer {
+        margin-right: 20px;
     }
 }
