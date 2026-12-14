@@ -1,6 +1,6 @@
-import "./RodaPe.css";
+import "./Rodape.css";
 
-export function RodaPe() {
+export function Rodape() {
   const anoAtual = new Date().getFullYear();
 
   return (
@@ -59,4 +59,4 @@ export function RodaPe() {
   );
 }
 
-export default RodaPe;
+export default Rodape;
